@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://unumericy.github.io/wandmark/sitemap.xml
